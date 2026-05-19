@@ -37,9 +37,18 @@ export const ProjectsSection = ({
     setShowAll(false);
   }, [activeCategory]);
 
+  const getOrderedProjects = (projects: typeof PROJECTS) => {
+    // Move Solution Hub to the front
+    const solutionHub = projects.find(p => p.title === 'Solution Hub');
+    if (solutionHub) {
+      return [solutionHub, ...projects.filter(p => p.title !== 'Solution Hub')];
+    }
+    return projects;
+  };
+
   const filteredProjects = activeCategory === 'all'
-    ? PROJECTS
-    : PROJECTS.filter(project => project.category === activeCategory as ProjectCategory);
+    ? getOrderedProjects(PROJECTS)
+    : getOrderedProjects(PROJECTS.filter(project => project.category === activeCategory as ProjectCategory));
 
   const displayedProjects = isMobile && !showAll 
     ? filteredProjects.slice(0, 3) 

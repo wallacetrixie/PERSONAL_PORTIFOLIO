@@ -884,7 +884,7 @@ export const PROJECTS: Project[] = [
     category: 'backend',
     image: solutionHubImg,
     githubUrl: 'https://github.com/wallacetrixie',
-    liveUrl: 'https://example.com',
+    liveUrl: 'https://solution-hubsystem.vercel.app/',
     featured: true,
     date: '2024-10',
     problemSolved: 'Freelancers and clients struggle with payment security, trust issues, and project misunderstandings on traditional platforms. High fees, delayed payments, and lack of escrow protection create friction. Solution Hub solves this with escrow-based payments, milestone tracking, transparent rating systems, and built-in communication tools, ensuring fair transactions and successful project completion for both parties.',

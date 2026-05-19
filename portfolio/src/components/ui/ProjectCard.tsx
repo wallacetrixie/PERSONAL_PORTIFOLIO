@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import { ExternalLink } from 'lucide-react';
 import type { Project } from '../../types';
 
 interface ProjectCardProps {
@@ -8,10 +10,31 @@ interface ProjectCardProps {
 
 export const ProjectCard = ({ project }: ProjectCardProps) => {
   const navigate = useNavigate();
+  const [isMobile, setIsMobile] = useState<boolean>(window.innerWidth < 768);
+  const isSolutionHub = project.title === 'Solution Hub';
+
+  useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+
+    window.addEventListener('resize', checkMobile);
+    return () => window.removeEventListener('resize', checkMobile);
+  }, []);
 
   const handleCardClick = () => {
-    // Always navigate to detail page for all screen sizes
-    navigate(`/projects/${project.id}`);
+    // For Solution Hub on mobile, redirect to live project
+    if (isSolutionHub && isMobile) {
+      window.open('https://solution-hubsystem.vercel.app/', '_blank');
+    } else {
+      // For other projects or desktop, navigate to detail page
+      navigate(`/projects/${project.id}`);
+    }
+  };
+
+  const handleViewLiveClick = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    window.open('https://solution-hubsystem.vercel.app/', '_blank');
   };
 
   return (
@@ -43,20 +66,34 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
           } as React.CSSProperties}
         />
         
-        {/* Overlay on Hover */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileHover={{ opacity: 1 }}
-          transition={{ duration: 0.3 }}
-          className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent flex flex-col justify-end p-6"
-        >
-          {/* Read More Button */}
-          <div className="flex justify-center">
-            <div className="px-6 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white rounded-lg transition-colors duration-200 font-medium border border-white/30 text-center">
-              Read More About Project
+        {/* Overlay on Hover - Desktop Only for Solution Hub */}
+        {!(isSolutionHub && isMobile) && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            whileHover={{ opacity: 1 }}
+            transition={{ duration: 0.3 }}
+            className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent flex flex-col justify-end p-6"
+          >
+            {/* Buttons Container */}
+            <div className="flex flex-col gap-3">
+              {/* View Live Project Button - Only for Solution Hub on Desktop */}
+              {isSolutionHub && !isMobile && (
+                <button
+                  onClick={handleViewLiveClick}
+                  className="px-6 py-3 bg-[#8B5E3C] hover:bg-[#A0704A] backdrop-blur-sm text-white rounded-lg transition-colors duration-200 font-medium border border-[#D4AF8C]/30 text-center flex items-center justify-center gap-2"
+                >
+                  <ExternalLink size={16} />
+                  View Live Project
+                </button>
+              )}
+              
+              {/* Read More Button */}
+              <div className="px-6 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white rounded-lg transition-colors duration-200 font-medium border border-white/30 text-center">
+                Read More About Project
+              </div>
             </div>
-          </div>
-        </motion.div>
+          </motion.div>
+        )}
 
         {/* Featured Badge */}
         {project.featured && (

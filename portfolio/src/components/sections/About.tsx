@@ -130,7 +130,7 @@ export const About = () => {
               {[
                 { value: '5+', label: 'Years of Experience' },
                 { value: '50+', label: 'Projects Completed' },
-                { value: '30+', label: 'Satisfied Clients' },
+                { value: '30+', label: 'Contributions' },
               ].map((stat, index) => (
                 <motion.div
                   key={stat.label}

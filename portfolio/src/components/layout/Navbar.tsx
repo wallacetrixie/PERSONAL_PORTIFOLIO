@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence, type Variants } from 'framer-motion';
 import { NAV_LINKS } from '../../constants';
+import portraitImage from '../../assets/images/pot.jpg';
 
 export const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -108,10 +109,14 @@ export const Navbar = () => {
             {/* Brand Logo - Minimalist */}
             <Link
               to="/"
-              className="font-playfair font-bold text-lg text-[#F5F5F5] tracking-tight hover:text-[#D4AF8C] transition-colors duration-300"
+              className="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 p-1.5 shadow-lg shadow-black/20 transition-transform duration-300 hover:scale-105"
               aria-label="Azma Digital - Home"
             >
-              Azma Digital
+              <img
+                src={portraitImage}
+                alt="Azma Digital profile picture"
+                className="h-11 w-11 rounded-full object-cover sm:h-12 sm:w-12"
+              />
             </Link>
 
             {/* Desktop Navigation */}

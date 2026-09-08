@@ -45,16 +45,11 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: 'Tailwind', icon: '🌊' }
     ],
     technologies: [
-      'React.js',
-      'Next.js',
-      'TypeScript',
-      'JavaScript (ES6+)',
-      'Tailwind CSS',
-      'HTML5 & CSS3',
-      'Redux/Zustand',
-      'Framer Motion',
-      'Vue.js',
-      'Vite'
+      'Modern JavaScript',
+      'Component Architecture',
+      'Responsive Design',
+      'State Management',
+      'Performance Optimization'
     ]
   },
   {
@@ -70,16 +65,11 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: 'Sketch', icon: '✏️' }
     ],
     technologies: [
-      'Figma',
-      'Adobe XD',
-      'Sketch',
-      'Wireframing',
+      'Visual Design',
       'Prototyping',
-      'Design Systems',
       'User Research',
-      'Usability Testing',
-      'Adobe Photoshop',
-      'Illustrator'
+      'Design Systems',
+      'Accessibility'
     ]
   },
   {
@@ -95,72 +85,57 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: 'MongoDB', icon: '🗄️' }
     ],
     technologies: [
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-      'MySQL',
-      'PostgreSQL',
-      'REST APIs',
-      'GraphQL',
-      'Firebase',
-      'Prisma',
-      'JWT Auth'
+      'API Design',
+      'Database Design',
+      'Authentication',
+      'Scalability',
+      'Testing & Monitoring'
     ]
   },
   {
     id: 'devops',
-    title: 'DevOps & Cloud',
-    tagline: 'I streamline development with modern tooling and deployment',
+    title: 'Cloud Infrastructure',
+    tagline: 'I deploy and manage scalable cloud environments for reliable delivery',
     color: 'green',
     position: 'left',
     rotation: -3,
     techIcons: [
-      { name: 'Git', icon: '🔀' },
+      { name: 'AWS', icon: '☁️' },
       { name: 'Docker', icon: '🐳' },
-      { name: 'AWS', icon: '☁️' }
+      { name: 'GitHub Actions', icon: '🔄' }
     ],
     technologies: [
-      'Git & GitHub',
-      'Docker',
-      'AWS (EC2, S3)',
-      'Vercel',
-      'Netlify',
-      'Linux CLI',
-      'CI/CD',
-      'GitHub Actions',
-      'Nginx',
-      'PM2'
+      'AWS EC2 & S3',
+      'IAM & Access Control',
+      'Docker Containerization',
+      'CI/CD Pipelines',
+      'Nginx Deployment'
     ]
   },
   {
     id: 'mobile',
-    title: 'Mobile Development',
-    tagline: 'I create responsive and native mobile experiences',
+    title: 'System Administration',
+    tagline: 'I maintain secure, reliable systems and user environments',
     color: 'orange',
     position: 'center',
     rotation: 2,
     techIcons: [
-      { name: 'React Native', icon: '📱' },
-      { name: 'PWA', icon: '⚡' },
-      { name: 'Flutter', icon: '🎯' }
+      { name: 'Linux', icon: '🐧' },
+      { name: 'Shell', icon: '💻' },
+      { name: 'Monitoring', icon: '📊' }
     ],
     technologies: [
-      'React Native',
-      'PWA',
-      'Responsive Design',
-      'Mobile-First',
-      'Flutter',
-      'Expo',
-      'React Navigation',
-      'AsyncStorage',
-      'Push Notifications',
-      'App Performance'
+      'Linux Administration',
+      'Shell Scripting',
+      'User & Permission Management',
+      'Backup & Recovery',
+      'Service Monitoring'
     ]
   },
   {
     id: 'network',
     title: 'Network Engineering',
-    tagline: 'I design and secure  network infrastructure',
+    tagline: 'I design, secure, and troubleshoot network infrastructure',
     color: 'pink',
     position: 'right',
     rotation: -2,
@@ -174,12 +149,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       'TCP/IP',
       'VPN Configuration',
       'Firewall Management',
-      'DNS & DHCP',
-      'Network Security',
-      'Routing & Switching',
-      'Load Balancing',
-      'Network Monitoring',
-      'Wireshark'
+      'DNS & DHCP'
     ]
   }
 ];

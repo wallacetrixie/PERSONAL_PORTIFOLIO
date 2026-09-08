@@ -112,44 +112,44 @@ export const SERVICES: Service[] = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 'testimonial-1',
-    name: 'Grace Wanjiku',
+    name: 'E-commerce Checkout Flow',
     rating: 5,
-    feedback: 'Wallace delivered an exceptional e-commerce platform that exceeded our expectations. His attention to detail and technical expertise made the entire process smooth and efficient. Highly recommended!',
+    feedback: 'I contributed in this project by building a smooth e-commerce checkout experience, refining the user flow, and making the purchase journey fast and reliable.',
     date: 'September 2024'
   },
   {
     id: 'testimonial-2',
-    name: 'Brian Ochieng',
+    name: 'Mobile App Launch',
     rating: 5,
-    feedback: 'Working with Wallace was a game-changer for our business. He built our mobile app from scratch and delivered it ahead of schedule. His code quality and communication skills are outstanding.',
+    feedback: 'I contributed in this project by developing the mobile app foundation, implementing core screens, and helping deliver a clean launch-ready experience.',
     date: 'August 2024'
   },
   {
     id: 'testimonial-3',
-    name: 'Faith Muthoni',
+    name: 'Brand Identity Website',
     rating: 5,
-    feedback: 'The website Wallace created for us perfectly captures our brand identity. Our online engagement has increased significantly since launch. Professional, creative, and highly skilled!',
+    feedback: 'I contributed in this project by designing and shipping a website that reflected the brand identity clearly and improved the overall digital presence.',
     date: 'July 2024'
   },
   {
     id: 'testimonial-4',
-    name: 'David Kamau',
+    name: 'Cloud Migration Setup',
     rating: 5,
-    feedback: 'Wallace helped us migrate our infrastructure to the cloud, significantly reducing our costs while improving performance. His expertise is top-notch. A true professional!',
+    feedback: 'I contributed in this project by migrating key systems to the cloud, improving deployment performance, and helping reduce operational overhead.',
     date: 'June 2024'
   },
   {
     id: 'testimonial-5',
-    name: 'Mary Akinyi',
+    name: 'Inventory Management System',
     rating: 5,
-    feedback: 'The inventory management system Wallace developed has streamlined our operations tremendously. His understanding of business needs combined with technical skills is impressive.',
+    feedback: 'I contributed in this project by building an inventory management system that streamlined operations and made daily tracking more efficient.',
     date: 'May 2024'
   },
   {
     id: 'testimonial-6',
-    name: 'Peter Mwangi',
+    name: 'Payment Integration Module',
     rating: 5,
-    feedback: 'Wallace integrated multiple payment systems into our platform seamlessly. His API development skills and problem-solving abilities are exceptional. Will definitely work with him again!',
+    feedback: 'I contributed in this project by integrating payment APIs, stabilizing transaction flows, and making the platform easier to use end to end.',
     date: 'April 2024'
   }
 ];

@@ -27,13 +27,13 @@ export const TestimonialsSection = ({ testimonials }: TestimonialsSectionProps) 
           className="text-center mb-16 lg:mb-20"
         >
           <p className="text-sm tracking-[0.2em] text-[#8B5E3C] font-medium mb-6 uppercase">
-            Client Feedback
+            Project Contributions
           </p>
           <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold font-playfair text-[#F5F5F5] mb-8">
-            What Clients <span className="text-[#8B5E3C]">Say</span>
+            What I <span className="text-[#8B5E3C]">Contributed</span>
           </h2>
           <p className="text-lg text-[#E8E8E8] max-w-3xl mx-auto leading-[1.8]">
-            Clear, direct feedback from people I’ve worked with across design, development, and digital delivery.
+            A snapshot of the work I contributed across design, development, integrations, and digital delivery.
           </p>
         </motion.div>
 
@@ -57,7 +57,7 @@ export const TestimonialsSection = ({ testimonials }: TestimonialsSectionProps) 
                   <h3 className="text-[#F5F5F5] font-playfair text-xl font-bold">
                     {testimonial.name}
                   </h3>
-                  <p className="text-sm text-[#B0B0B0] mt-1">Verified Client</p>
+                  <p className="text-sm text-[#B0B0B0] mt-1">Project Contribution</p>
                 </div>
                 <div className="text-sm text-[#8B5E3C] font-medium whitespace-nowrap">
                   {testimonial.date}

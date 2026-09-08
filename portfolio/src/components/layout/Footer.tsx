@@ -73,15 +73,7 @@ export const Footer = () => {
 
         <div className="mt-14 pt-8 border-t border-[#8B5E3C]/20 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-[#B0B0B0]">
           <p>© {currentYear} {PERSONAL_INFO.name}. All rights reserved.</p>
-          <div className="flex items-center gap-4">
-            <button className="hover:text-[#D4AF8C] transition-colors">
-              Privacy Policy
-            </button>
-            <span className="text-[#8B5E3C]/60">•</span>
-            <button className="hover:text-[#D4AF8C] transition-colors">
-              Terms of Service
-            </button>
-          </div>
+          <div />
         </div>
       </div>
     </footer>

@@ -7,7 +7,7 @@ interface TestimonialsSectionProps {
 
 export const TestimonialsSection = ({ testimonials }: TestimonialsSectionProps) => {
   return (
-    <section id="testimonials" className="relative min-h-screen py-24 lg:py-32 bg-[#121212] overflow-hidden">
+    <section id="contributions" className="relative min-h-screen py-24 lg:py-32 bg-[#121212] overflow-hidden">
       {/* Film grain texture overlay */}
       <div
         className="absolute inset-0 opacity-[0.03] pointer-events-none mix-blend-multiply"

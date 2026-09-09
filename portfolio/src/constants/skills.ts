@@ -54,22 +54,22 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   },
   {
     id: 'design',
-    title: 'UI/UX Design',
-    tagline: 'I Turn ideas into delightful, intuitive user experiences',
+    title: 'AI Engineering',
+    tagline: 'I build intelligent systems that automate workflows, surface insights, and enhance decision-making',
     color: 'purple',
     position: 'center',
     rotation: 2,
     techIcons: [
-      { name: 'Figma', icon: '🎨' },
-      { name: 'Adobe XD', icon: '📐' },
-      { name: 'Sketch', icon: '✏️' }
+      { name: 'OpenAI', icon: '🤖' },
+      { name: 'Python', icon: '🐍' },
+      { name: 'Automation', icon: '⚙️' }
     ],
     technologies: [
-      'Visual Design',
-      'Prototyping',
-      'User Research',
-      'Design Systems',
-      'Accessibility'
+      'Prompt Engineering',
+      'Machine Learning',
+      'AI Integrations',
+      'Workflow Automation',
+      'Data Analysis'
     ]
   },
   {

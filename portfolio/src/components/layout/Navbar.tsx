@@ -101,7 +101,7 @@ export const Navbar = () => {
         variants={navbarVariants}
         initial="initial"
         animate="animate"
-        className="fixed top-0 left-0 right-0 z-50 bg-[#121212]/95 border-b border-white/5 py-6"
+        className="fixed top-0 left-0 right-0 z-50 bg-[#121212]/95 border-b border-white/5 py-4"
       >
         <nav className="container mx-auto px-4 lg:px-8" role="navigation" aria-label="Main navigation">
           <div className="flex items-center justify-between">
@@ -109,13 +109,13 @@ export const Navbar = () => {
             {/* Brand Logo - Minimalist */}
             <Link
               to="/"
-              className="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 p-1.5 shadow-lg shadow-black/20 transition-transform duration-300 hover:scale-105"
+              className="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 p-1 shadow-lg shadow-black/20 transition-transform duration-300 hover:scale-105"
               aria-label="Azma Digital - Home"
             >
               <img
                 src={portraitImage}
                 alt="Azma Digital profile picture"
-                className="h-11 w-11 rounded-full object-cover sm:h-12 sm:w-12"
+                className="h-10 w-10 rounded-full object-cover sm:h-11 sm:w-11"
               />
             </Link>
 

@@ -38,7 +38,7 @@ export const Home = () => {
       <section id="development-framework">
         <DevelopmentFramework />
       </section>
-      <section id="testimonials">
+      <section id="contributions">
         <TestimonialsSection testimonials={TESTIMONIALS} />
       </section>
       <section id="map">

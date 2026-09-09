@@ -114,42 +114,42 @@ export const TESTIMONIALS: Testimonial[] = [
     id: 'testimonial-1',
     name: 'E-commerce Checkout Flow',
     rating: 5,
-    feedback: 'I contributed in this project by building a smooth e-commerce checkout experience, refining the user flow, and making the purchase journey fast and reliable.',
+    feedback: 'A smooth e-commerce checkout experience took shape through careful user-flow refinement and a purchase journey tuned for speed and reliability.',
     date: 'September 2024'
   },
   {
     id: 'testimonial-2',
     name: 'Mobile App Launch',
     rating: 5,
-    feedback: 'I contributed in this project by developing the mobile app foundation, implementing core screens, and helping deliver a clean launch-ready experience.',
+    feedback: 'The mobile app foundation was built out with core screens and launch-ready polish to support a clean first release.',
     date: 'August 2024'
   },
   {
     id: 'testimonial-3',
     name: 'Brand Identity Website',
     rating: 5,
-    feedback: 'I contributed in this project by designing and shipping a website that reflected the brand identity clearly and improved the overall digital presence.',
+    feedback: 'A brand-aligned website was designed and shipped to express the identity clearly and strengthen the overall digital presence.',
     date: 'July 2024'
   },
   {
     id: 'testimonial-4',
     name: 'Cloud Migration Setup',
     rating: 5,
-    feedback: 'I contributed in this project by migrating key systems to the cloud, improving deployment performance, and helping reduce operational overhead.',
+    feedback: 'Key systems moved into the cloud, creating a faster deployment path and easing operational overhead along the way.',
     date: 'June 2024'
   },
   {
     id: 'testimonial-5',
     name: 'Inventory Management System',
     rating: 5,
-    feedback: 'I contributed in this project by building an inventory management system that streamlined operations and made daily tracking more efficient.',
+    feedback: 'An inventory management system came together to streamline operations and make daily tracking noticeably more efficient.',
     date: 'May 2024'
   },
   {
     id: 'testimonial-6',
     name: 'Payment Integration Module',
     rating: 5,
-    feedback: 'I contributed in this project by integrating payment APIs, stabilizing transaction flows, and making the platform easier to use end to end.',
+    feedback: 'Payment APIs were integrated and transaction flows stabilized, making the platform easier to use from start to finish.',
     date: 'April 2024'
   }
 ];

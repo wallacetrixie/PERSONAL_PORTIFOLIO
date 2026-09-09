@@ -16,7 +16,7 @@ export const NAV_LINKS: NavLink[] = [
   { id: '3', label: 'Skills', path: '/#skills' },
   { id: '4', label: 'Services', path: '/#services' },
   { id: '5', label: 'Projects', path: '/#projects' },
-  { id: '6', label: 'Testimonials', path: '/#testimonials' },
+  { id: '6', label: 'Contributions', path: '/#contributions' },
   { id: '7', label: 'Location', path: '/#map' },
 ];
 
@@ -73,7 +73,7 @@ export const ABOUT_INFO = {
   skills: [
     { name: 'Clean Code', category: 'development' },
     { name: 'Backend Development', category: 'development' },
-    { name: 'UI/UX Design', category: 'design' },
+    { name: 'AI Solutions', category: 'development' },
     { name: 'Performance Optimization', category: 'development' },
     { name: 'Quality Assurance', category: 'development' },
     { name: 'Team Collaboration', category: 'soft-skills' },
@@ -264,7 +264,7 @@ export const PROJECTS: Project[] = [
     title: 'Taskify',
     description: 'A job-searching platform that helps applicants find work and employers post opportunities. Features advanced search filters, user profiles, application tracking, and an intuitive UI/UX.',
     longDescription: 'Taskify revolutionizes the job search experience by connecting talented professionals with employers through an intelligent matching system. The platform features advanced search algorithms, real-time notifications, application tracking, and a streamlined interface that makes finding the perfect job opportunity effortless.',
-    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'React Router', 'State Management', 'UI/UX Design'],
+    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'React Router', 'State Management', 'AI Integration'],
     category: 'frontend',
     image: taskifyImg,
     githubUrl: 'https://github.com/wallacetrixie',

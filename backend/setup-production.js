@@ -13,7 +13,7 @@ const rl = readline.createInterface({
   output: process.stdout
 });
 
-console.log('\n🚀 Portfolio Backend - Production Deployment Helper\n');
+console.log('\n Portfolio Backend - Production Deployment Helper\n');
 console.log('This tool will help you:');
 console.log('1. Generate secure secrets');
 console.log('2. Create environment variables template');
@@ -35,16 +35,16 @@ async function main() {
   const jwtSecret = generateSecret();
   const sessionSecret = generateSecret();
   
-  console.log('\n✅ Generated JWT_SECRET:');
+  console.log('\n Generated JWT_SECRET:');
   console.log(jwtSecret);
-  console.log('\n✅ Generated SESSION_SECRET:');
+  console.log('\n Generated SESSION_SECRET:');
   console.log(sessionSecret);
   
   console.log('\n' + '='.repeat(60));
   console.log('STEP 2: Collect Information');
   console.log('='.repeat(60));
   
-  console.log('\n📋 Please provide the following information:\n');
+  console.log('\n Please provide the following information:\n');
   
   const frontendUrl = await question('Frontend URL (e.g., https://yoursite.com): ');
   const railwayHost = await question('Railway DB_HOST (from Railway Variables tab): ');
@@ -53,7 +53,7 @@ async function main() {
   const railwayPassword = await question('Railway DB_PASSWORD: ');
   const railwayDatabase = await question('Railway DB_NAME (default: railway): ') || 'railway';
   
-  console.log('\n📧 Email Configuration:\n');
+  console.log('\n Email Configuration:\n');
   const smtpUser = await question('Gmail Email Address: ');
   const smtpPass = await question('Gmail App Password (16 characters): ');
   const notificationEmail = await question('Notification Email (or press Enter for same): ') || smtpUser;
@@ -63,10 +63,7 @@ async function main() {
   console.log('='.repeat(60));
   
   const envConfig = `
-# ============================================================
-# PRODUCTION ENVIRONMENT VARIABLES FOR RENDER
-# Copy and paste these into Render Environment Variables
-# ============================================================
+
 
 # Server Configuration
 NODE_ENV=production
@@ -109,7 +106,7 @@ MAX_LOGIN_ATTEMPTS=5
 LOCKOUT_DURATION=900000
 `;
 
-  console.log('\n✅ Your Production Environment Variables:\n');
+  console.log('\n Your Production Environment Variables:\n');
   console.log(envConfig);
   
   console.log('\n' + '='.repeat(60));
@@ -176,17 +173,17 @@ LOCKOUT_DURATION=900000
   console.log('='.repeat(60));
   
   if (allValid) {
-    console.log('\n✅ All validations passed!\n');
-    console.log('📋 To deploy to Render:');
+    console.log('\n All validations passed!\n');
+    console.log(' To deploy to Render:');
     console.log('1. Copy the environment variables above');
     console.log('2. Go to Render.com → Your Web Service → Environment');
     console.log('3. Add each variable one by one');
     console.log('4. Save and deploy\n');
   } else {
-    console.log('\n⚠️  Some validations failed. Please review and correct.\n');
+    console.log('\n  Some validations failed. Please review and correct.\n');
   }
   
-  console.log('📚 For detailed deployment instructions, see:');
+  console.log(' For detailed deployment instructions, see:');
   console.log('   backend/docs/PRODUCTION_DEPLOYMENT_GUIDE.md\n');
   
   const saveToFile = await question('Save configuration to file? (yes/no): ');
@@ -195,12 +192,12 @@ LOCKOUT_DURATION=900000
     const fs = require('fs');
     const filename = '.env.production';
     fs.writeFileSync(filename, envConfig);
-    console.log(`\n✅ Configuration saved to: ${filename}`);
-    console.log('⚠️  DO NOT commit this file to Git!\n');
+    console.log(`\n Configuration saved to: ${filename}`);
+    console.log('  DO NOT commit this file to Git!\n');
   }
   
   console.log('='.repeat(60));
-  console.log('🎉 Configuration Complete!');
+  console.log(' Configuration Complete!');
   console.log('='.repeat(60));
   
   rl.close();
@@ -208,7 +205,7 @@ LOCKOUT_DURATION=900000
 
 // Run the script
 main().catch(error => {
-  console.error('\n❌ Error:', error.message);
+  console.error('\n Error:', error.message);
   rl.close();
   process.exit(1);
 });

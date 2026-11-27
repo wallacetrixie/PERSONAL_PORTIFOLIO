@@ -66,11 +66,11 @@ async function testBackend(backendUrl) {
   if (!result.success) {
     console.log('❌ Connection Failed');
     console.log(`   Error: ${result.error}`);
-    console.log('\n💡 Possible Causes:');
+    console.log('\n Possible Causes:');
     console.log('   - Backend URL is incorrect');
     console.log('   - Render service is down or spinning up');
     console.log('   - Network/firewall blocking request');
-    console.log('\n🔧 Solutions:');
+    console.log('\n Solutions:');
     console.log('   1. Verify backend URL is correct');
     console.log('   2. Check Render dashboard for service status');
     console.log('   3. Wait 30-60 seconds for service to spin up');

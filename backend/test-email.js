@@ -19,14 +19,14 @@ const colors = {
 
 const log = {
   info: (msg) => console.log(`${colors.blue}ℹ${colors.reset} ${msg}`),
-  success: (msg) => console.log(`${colors.green}✅${colors.reset} ${msg}`),
+  success: (msg) => console.log(`${colors.green}${colors.reset} ${msg}`),
   error: (msg) => console.log(`${colors.red}❌${colors.reset} ${msg}`),
-  warning: (msg) => console.log(`${colors.yellow}⚠️${colors.reset} ${msg}`),
+  warning: (msg) => console.log(`${colors.yellow}${colors.reset} ${msg}`),
   header: (msg) => console.log(`\n${colors.cyan}${msg}${colors.reset}\n`),
 };
 
 async function testEmailService() {
-  log.header('📧 Email Service Test');
+  log.header(' Email Service Test');
 
   // Check if email is configured
   log.info('Checking email configuration...');
@@ -100,10 +100,10 @@ async function testEmailService() {
 // Run the test
 testEmailService()
   .then(() => {
-    console.log('\n✅ All tests passed!\n');
+    console.log('\n All tests passed!\n');
     process.exit(0);
   })
   .catch((error) => {
-    console.error('\n❌ Test failed:', error.message);
+    console.error('\n Test failed:', error.message);
     process.exit(1);
   });

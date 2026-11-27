@@ -127,40 +127,40 @@ const startServer = async () => {
     
     if (!dbConnected) {
       console.error(' Database connection failed. Please check your configuration.');
-      console.log('💡 Run "npm run init-db" to initialize the database first.');
+      console.log(' Run "npm run init-db" to initialize the database first.');
       process.exit(1);
     }
 
     verifyEmailConfig()
       .then((isVerified) => {
         if (isVerified) {
-          console.log('✅ Email service is configured and ready');
+          console.log(' Email service is configured and ready');
         } else {
-          console.warn('⚠️  Email service configuration needs attention');
-          console.log('💡 Check EMAIL_SETUP_GUIDE.md for configuration instructions');
+          console.warn(' Email service configuration needs attention');
+          console.log(' Check EMAIL_SETUP_GUIDE.md for configuration instructions');
         }
       })
       .catch((error) => {
-        console.warn('⚠️  Email service not configured:', error.message);
-        console.log('💡 Contact form will work but email notifications are disabled');
+        console.warn('  Email service not configured:', error.message);
+        console.log(' Contact form will work but email notifications are disabled');
       });
 
     app.listen(PORT, () => {
-      console.log('\n🚀 Server is running!');
-      console.log(`📍 Port: ${PORT}`);
-      console.log(`🌍 Environment: ${process.env.NODE_ENV || 'development'}`);
-      console.log(`🔗 API URL: http://localhost:${PORT}`);
-      console.log(`📧 Contact endpoint: http://localhost:${PORT}/api/contact`);
+      console.log('\n Server is running!');
+      console.log(` Port: ${PORT}`);
+      console.log(` Environment: ${process.env.NODE_ENV || 'development'}`);
+      console.log(` API URL: http://localhost:${PORT}`);
+      console.log(` Contact endpoint: http://localhost:${PORT}/api/contact`);
       
       if (process.env.NODE_ENV === 'production') {
-        console.log('\n🔒 Production mode: Security features enabled');
+        console.log('\n Production mode: Security features enabled');
       } else {
-        console.log('\n⚠️  Development mode: Some security features relaxed');
+        console.log('\n  Development mode: Some security features relaxed');
       }
       console.log('');
     });
   } catch (error) {
-    console.error('❌ Failed to start server:', error.message);
+    console.error(' Failed to start server:', error.message);
     process.exit(1);
   }
 };

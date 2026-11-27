@@ -107,7 +107,7 @@ async function setupSuperAdmin() {
     const superAdminExists = await checkExistingSuperAdmin();
     
     if (superAdminExists) {
-      console.log(`${colors.yellow}⚠️  A super admin already exists in the database!${colors.reset}\n`);
+      console.log(`${colors.yellow}  A super admin already exists in the database!${colors.reset}\n`);
       const overwrite = await question('Do you want to create another admin user? (yes/no): ');
       
       if (overwrite.toLowerCase() !== 'yes' && overwrite.toLowerCase() !== 'y') {
@@ -126,13 +126,13 @@ async function setupSuperAdmin() {
       email = await question('Email address: ');
       
       if (!isValidEmail(email)) {
-        console.log(`${colors.red}❌ Invalid email format. Please try again.${colors.reset}`);
+        console.log(`${colors.red} Invalid email format. Please try again.${colors.reset}`);
         continue;
       }
 
       const exists = await emailExists(email);
       if (exists) {
-        console.log(`${colors.red}❌ This email already exists. Please use a different email.${colors.reset}`);
+        console.log(`${colors.red} This email already exists. Please use a different email.${colors.reset}`);
         continue;
       }
 
@@ -152,7 +152,7 @@ async function setupSuperAdmin() {
       const confirmPassword = await question('Confirm password: ');
       
       if (password !== confirmPassword) {
-        console.log(`${colors.red}❌ Passwords do not match. Please try again.${colors.reset}`);
+        console.log(`${colors.red} Passwords do not match. Please try again.${colors.reset}`);
         continue;
       }
 
@@ -168,7 +168,7 @@ async function setupSuperAdmin() {
       username = await question('Username (3-50 characters): ');
       
       if (username.length < 3 || username.length > 50) {
-        console.log(`${colors.red}❌ Username must be between 3 and 50 characters.${colors.reset}`);
+        console.log(`${colors.red} Username must be between 3 and 50 characters.${colors.reset}`);
         continue;
       }
 
@@ -180,7 +180,7 @@ async function setupSuperAdmin() {
         );
         
         if (result.rows.length > 0) {
-          console.log(`${colors.red}❌ Username already exists. Please choose another.${colors.reset}`);
+          console.log(`${colors.red} Username already exists. Please choose another.${colors.reset}`);
           continue;
         }
       } catch (error) {
@@ -222,14 +222,14 @@ async function setupSuperAdmin() {
       [adminId]
     );
 
-    console.log(`\n${colors.bright}${colors.green}✅ SUCCESS!${colors.reset}`);
+    console.log(`\n${colors.bright}${colors.green} SUCCESS!${colors.reset}`);
     console.log(`${colors.green}Super admin created successfully!${colors.reset}\n`);
     console.log(`${colors.bright}${colors.cyan}Admin Details:${colors.reset}`);
     console.log(`${colors.bright}ID:${colors.reset}        ${adminId}`);
     console.log(`${colors.bright}Email:${colors.reset}     ${email}`);
     console.log(`${colors.bright}Username:${colors.reset}  ${username}`);
     console.log(`${colors.bright}Role:${colors.reset}      super_admin`);
-    console.log(`\n${colors.yellow}⚠️  IMPORTANT: Keep these credentials safe!${colors.reset}`);
+    console.log(`\n${colors.yellow}  IMPORTANT: Keep these credentials safe!${colors.reset}`);
     console.log(`${colors.yellow}You will use these to log into your admin dashboard.${colors.reset}\n`);
 
     console.log(`${colors.bright}${colors.cyan}Next Steps:${colors.reset}`);
@@ -238,7 +238,7 @@ async function setupSuperAdmin() {
     console.log(`3. Log in with your email and password\n`);
 
   } catch (error) {
-    console.error(`\n${colors.red}❌ Error creating super admin:${colors.reset}`, error.message);
+    console.error(`\n${colors.red} Error creating super admin:${colors.reset}`, error.message);
     
     if (error.code === 'ER_DUP_ENTRY') {
       console.log(`${colors.yellow}This email or username already exists in the database.${colors.reset}\n`);
@@ -253,10 +253,10 @@ async function setupSuperAdmin() {
 async function testConnection() {
   try {
     await pool.query('SELECT 1');
-    console.log(`${colors.green}✅ Database connection successful${colors.reset}`);
+    console.log(`${colors.green} Database connection successful${colors.reset}`);
     return true;
   } catch (error) {
-    console.error(`${colors.red}❌ Database connection failed:${colors.reset}`, error.message);
+    console.error(`${colors.red}Database connection failed:${colors.reset}`, error.message);
     console.log(`\n${colors.yellow}Please check your database configuration in .env file${colors.reset}\n`);
     return false;
   }

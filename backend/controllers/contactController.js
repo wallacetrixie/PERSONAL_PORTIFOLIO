@@ -10,7 +10,7 @@ class ContactController {
 
       sendContactNotification(contact)
         .then(() => {
-          console.log('✅ Email notification sent for contact:', contact.id);
+          console.log(' Email notification sent for contact:', contact.id);
         })
         .catch((error) => {
           console.error('❌ Failed to send email notification:', error.message);
